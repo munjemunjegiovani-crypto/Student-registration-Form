@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>School Admission Form</h2>
+        <div form="registrationForm">
+            <label>Full Name:</label><br>
+            <input type="text" id="studentName" placeholder="At least 6 characters"><br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" id="studentEmail"><br><br>
+
+            <label>Telephone:</label><br>
+            <input type="text" id="studentPhone" placeholder="At least 9 digits"><br><br>
+
+            <label>All Total Grades:</label><br>
+            <input type="number" id="studentGrades"><br><br>
+
+            <label>Department:</label><br>
+            <input type="text" id="studentDept"><br><br>
+
+            <button type="button" onclick="validateForm()">Submit Registration</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
